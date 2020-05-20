@@ -1,1 +1,1 @@
-Welcome to the vk-bot-java-sdk wiki!
+[https://vksdk.github.io/vk-sdk-kotlin](https://vksdk.github.io/vk-sdk-kotlin)
