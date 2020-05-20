@@ -1,1 +1,0 @@
-<a href="https://vk.com/vkbotsdk"><img src="https://pp.userapi.com/c836320/v836320194/5a1f5/SQhIp9y6zKU.jpg"></img></a>
